@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Nasiri;Maryam;;;
+FN;CHARSET=UTF-8:Maryam Nasiri
+FN;CHARSET=UTF-8:مریم نصیری
+TITLE;CHARSET=UTF-8:International Business Development Manager
+NOTE;CHARSET=UTF-8:Russian Tour Operator
+ADR;TYPE=WORK;CHARSET=UTF-8:;;Moscow – Saint Petersburg;;;;Russia
+TEL;TYPE=CELL,VOICE:+79219120666
+EMAIL;TYPE=WORK,INTERNET:maryam@da-travel.ru
+URL;TYPE=WORK:https://www.da-travel.ru
+URL;TYPE=WORK:https://da-travel.ru/incoming-russia
+END:VCARD
