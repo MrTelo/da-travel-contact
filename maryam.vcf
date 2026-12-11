@@ -5,12 +5,13 @@ FN;CHARSET=UTF-8:Maryam Nasiri
 FN;CHARSET=UTF-8:مریم نصیری
 ORG;CHARSET=UTF-8:Da-travel
 TITLE;CHARSET=UTF-8:International Business Development Manager
-NOTE;CHARSET=UTF-8:Russian Tour Operator
-ADR;TYPE=WORK;CHARSET=UTF-8:;;Moscow – Saint Petersburg;;;;Russia
+NOTE;CHARSET=UTF-8:DMC Russia
+ADR;TYPE=WORK;CHARSET=UTF-8:;;Saint Petersburg;;;;Russia
 TEL;TYPE=CELL,VOICE:+79219120666
-EMAIL;TYPE=WORK,INTERNET:maryam@da-travel.ru
-URL;TYPE=WORK:https://www.da-travel.ru
-URL;TYPE=WORK:https://da-travel.ru/incoming-russia
+item1.EMAIL;TYPE=INTERNET:maryam@da-travel.ru
+item1.X-ABLabel:Email
+item2.URL:https://da-travel.ru/incoming-russia
+item2.X-ABLabel:Website
 PHOTO;ENCODING=b;TYPE=JPEG:
  /9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwQDAwQEBAQFBQQFBwsHBwYGBw4K
  CggLEA4RERAOEA8SFBoWEhMYEw8QFh8XGBsbHR0dERYgIh8cIhocHRz/2wBDAQUF
